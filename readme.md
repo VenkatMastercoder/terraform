@@ -62,3 +62,20 @@ Topics covered in this class, mapped to `day_1`, `day_2`, and `day_3`.
 - Reusable S3 and EC2 modules
 - Calling the same module more than once (two S3 buckets)
 - VPC module layout (VPC, subnet, IGW, routes, SG, EC2)
+
+## Day 4 — Vault, conditionals, functions, and loops (`day_4`)
+
+### Vault integration (`terraform_vault`)
+
+- `hashicorp/vault` provider with `address` and `skip_child_token`
+- AppRole authentication (`auth_login`, `role_id`, `secret_id`)
+- Reading secrets with the `vault_kv_secret_v2` data source (`mount`, `name`)
+- Using Vault values in resources (`data.vault_kv_secret_v2.ec2.data["ami"]`)
+
+### Conditionals, functions, and loops (`terraform_extra`)
+
+- Conditional expression (`condition ? true : false`) for `instance_type` and `monitoring`
+- Loops with `count` and `count.index`
+- Loops with `for_each` and `each.key`
+- Functions: `toset()`, `upper()`, `length()`
+- `for` expressions in outputs (list and map)
